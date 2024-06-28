@@ -1,5 +1,5 @@
 mod constants;
-mod quote;
+pub mod quote;
 
 #[cfg(feature = "report")]
 pub mod report;
